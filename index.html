@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmarke</title>
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link rel="shortcut icon" href="Image/book-mark.png" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="home">
+      <div class="container">
+        <h1 class="bookmark display-5 text-center">Bookmarker</h1>
+        <hr />
+
+        <div class="icons">
+          <div
+            class="d-inline d-flex justify-content-center align-items-center"
+          >
+            <i class="fa-solid fa-bookmark fs-3 d-inline"></i>
+            <h2 class="d-inline">Bookmark your favorite sites</h2>
+            <i class="fa-solid fa-bookmark fs-3 d-inline"></i>
+          </div>
+        </div>
+
+        <label for="" class="fw-bold mt-4"
+          ><i class="fa-solid fa-book-bookmark pe-2 mb-3"></i> Site Name</label
+        >
+
+        <div class="mb-3 form">
+          <input
+          oninput="validateName()"
+            type="text"
+            class="form-control "
+            id="sitename"
+            placeholder="BookMark Name"
+          />
+        </div>
+        <label for="" class="fw-bold"
+          ><i class="fa-solid fa-link pe-2 mb-3"></i> Site URL</label
+        >
+
+        <div class="mb-3 form">
+          <input
+            type="text"
+            class="form-control"
+            id="urlname"
+            placeholder="Website URL"
+          />
+        </div>
+        <div class="bt text-center mt-4">
+          <button class="submit btn text-white px-5" onclick="add ()">
+            Submit
+          </button>
+        </div>
+
+        <hr class="mt-4"/>
+
+        <table class="table text-center mt-4">
+          <thead>
+            <tr>
+              <th scope="col">index</th>
+              <th scope="col">Website Name</th>
+              <th scope="col">Visit</th>
+              <th scope="col">Delete</th>
+            </tr>
+          </thead>
+          <tbody id="item">
+            <!-- <tr>
+              <th scope="row">1</th>
+              <td>Book Mark</td>
+              <td>
+                <a href="https://www.google.com" target="_blank"  class="btn btn-success">
+                  <i class="fa-solid fa-eye pe-2"></i>
+                  Visit
+                </a>
+              </td>
+              <td>
+                <a href="https://www.google.com" target="_blank" class="btn btn-danger"
+                  ><i class="fa-solid fa-trash-can"></i>
+                  Delete
+                </a>
+              </td>
+            </tr> -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+  </body>
+</html>
